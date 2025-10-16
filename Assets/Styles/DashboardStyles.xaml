@@ -1,0 +1,17 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!--外轮廓颜色-->
+    <SolidColorBrush x:Key="ColorBrush">
+        <SolidColorBrush.Color>#190E1C</SolidColorBrush.Color>
+    </SolidColorBrush>
+    <!--外轮廓进度颜色-->
+    <SolidColorBrush x:Key="ColorBrush1" Color="#2B1A51"></SolidColorBrush>
+    <!--中心圆盘颜色-->
+    <Color x:Key="ColorLight2" >#23153B</Color>
+    <Color x:Key="ColorLight1">#23153B</Color>
+    <Color x:Key="ColorLight">#45246B</Color>
+    <!--指针颜色-->
+    <Color x:Key="LightBlueColor1">#00C9FF</Color >
+    <Color x:Key="LightBlueColor2">#00C9FF</Color>
+    <Color x:Key="LightBlueColor3">#00C9F0</Color>
+</ResourceDictionary>

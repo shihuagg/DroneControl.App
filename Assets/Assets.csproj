@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Fonts\DingTalk-JinBuTi.ttf" />
+    <None Remove="Fonts\fontello.ttf" />
+    <None Remove="Fonts\iconfont.ttf" />
+    <None Remove="Fonts\iconfont_window.ttf" />
+    <None Remove="Images\img001.jpg" />
+    <None Remove="Images\img002.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Fonts\fontello.ttf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Fonts\DingTalk-JinBuTi.ttf" />
+    <Resource Include="Fonts\iconfont.ttf" />
+    <Resource Include="Fonts\iconfont_window.ttf" />
+    <Resource Include="Images\img002.png" />
+    <Resource Include="Images\NormalButtonImage.png" />
+    <Resource Include="Images\img001.jpg" />
+  </ItemGroup>
+
+</Project>
